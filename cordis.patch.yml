@@ -1,0 +1,17 @@
+# emil-skills-dsh bundle layer.
+#
+# Installing this package appends it to `dsh.profile.bundles`; the loader then
+# applies this patch, which mounts the package once on the host plane. The skill
+# registry is global there, so every agent preset sees the twenty skills.
+#
+# To register only some of them, add a config block — unknown names fail loudly
+# rather than being ignored:
+#
+#   - insert:
+#       - id: emil-skills-dsh
+#         name: 'emil-skills-dsh'
+#         config:
+#           skills: ['animate', 'review-animations', 'improve-animations', 'pick-ui-library']
+- insert:
+    - id: emil-skills-dsh
+      name: 'emil-skills-dsh'

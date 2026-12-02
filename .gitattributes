@@ -1,0 +1,3 @@
+# Byte pin: the vendored skill tree must not be rewritten by a checkout.
+# Without this, a Windows clone turns LF into CRLF and every hash below misses.
+skills/** -text

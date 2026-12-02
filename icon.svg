@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Emil skills">
+  <rect width="128" height="128" rx="28" fill="#fafafa"/>
+  <path d="M28 76c18-40 34-40 44-22s22 18 28-2" fill="none" stroke="#111114" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="100" cy="40" r="7" fill="#111114"/>
+</svg>
